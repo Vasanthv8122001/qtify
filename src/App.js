@@ -24,7 +24,7 @@ function App() {
     <>
       <Navbar />
       <Hero />
-      <Section title="Top Albums" data={topAlbums} type="album" defaultCarousel={false} />
+      <Section title="Top Albums" data={topAlbums} type="album" />
       <Section title="New Albums" data={newAlbums} type="album" />
       <Section
         title="Songs"
