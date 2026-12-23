@@ -1,0 +1,2 @@
+.right { position: absolute; top: 50%; right: 8px; transform: translateY(-50%); z-index: 10; }
+.btn { background: none; border: none; padding: 0; cursor: pointer; display: flex; }

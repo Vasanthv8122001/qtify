@@ -1,0 +1,30 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 570px;
+  height: 40px;
+  background: var(--color-white);
+  border-radius: 8px;
+  overflow: hidden;
+}
+.search {
+  flex: 1;
+  height: 100%;
+  border: none;
+  outline: none;
+  padding: 0 16px;
+  font-family: var(--font-main);
+  font-size: 14px;
+}
+.searchButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 14px;
+  border: none;
+  background: var(--color-white);
+  color: var(--color-black);
+  cursor: pointer;
+}

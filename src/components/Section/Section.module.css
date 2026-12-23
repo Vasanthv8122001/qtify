@@ -1,0 +1,19 @@
+.section { padding: 24px 32px 0; }
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.title { margin: 0; font-size: 20px; font-weight: 600; }
+.toggleText {
+  background: none;
+  border: none;
+  color: var(--color-primary);
+  font-family: var(--font-main);
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.grid { display: flex; flex-wrap: wrap; gap: 24px 40px; }
+.divider { margin-top: 32px; border: none; border-top: 4px solid var(--color-primary); }
